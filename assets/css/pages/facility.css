@@ -29,8 +29,8 @@
   margin: 8px 0 4px;
 }
 .fac-fact {
-  background: #fff;
-  border: 1px solid var(--line);
+  background: var(--surface-card);
+  border: 1px solid var(--line-strong);
   border-radius: var(--radius-md);
   padding: 16px 18px;
   box-shadow: var(--shadow-card);
@@ -54,8 +54,8 @@
 
 /* Reassurance / hard-case callout (no procedure revealed) */
 .fac-reassure {
-  background: rgba(139, 26, 26, 0.05);
-  border: 1px solid rgba(139, 26, 26, 0.15);
+  background: rgba(201, 123, 99, 0.08);
+  border: 1px solid rgba(201, 123, 99, 0.22);
   border-radius: var(--radius-md);
   padding: 20px 22px;
   margin-top: 8px;
