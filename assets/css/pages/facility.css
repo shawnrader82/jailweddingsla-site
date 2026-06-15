@@ -1,0 +1,86 @@
+/* ===================================================================
+   Jail Weddings LA — facility.css  (PAGE-SPECIFIC)
+   Styles unique to the individual facility detail pages.
+   Globals (hero, .service-detail, buttons, FAQ) live in global.css
+   =================================================================== */
+
+/* Breadcrumb trail */
+.fac-breadcrumb {
+  background: var(--surface-alt);
+  border-bottom: 1px solid var(--line);
+  font-size: 0.82rem;
+}
+.fac-breadcrumb__inner {
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding: 10px 24px;
+  color: var(--muted);
+}
+.fac-breadcrumb a { color: var(--muted); }
+.fac-breadcrumb a:hover { color: var(--accent); }
+.fac-breadcrumb__sep { margin: 0 8px; opacity: 0.5; }
+.fac-breadcrumb__current { color: var(--ink); font-weight: 600; }
+
+/* Quick-facts card grid (public-knowledge only) */
+.fac-facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 16px;
+  margin: 8px 0 4px;
+}
+.fac-fact {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  padding: 16px 18px;
+  box-shadow: var(--shadow-card);
+}
+.fac-fact__label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 6px;
+}
+.fac-fact__value {
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: var(--ink);
+  line-height: 1.4;
+}
+.fac-fact__value a { color: var(--ink); }
+.fac-fact__value a:hover { color: var(--accent); }
+
+/* Reassurance / hard-case callout (no procedure revealed) */
+.fac-reassure {
+  background: rgba(139, 26, 26, 0.05);
+  border: 1px solid rgba(139, 26, 26, 0.15);
+  border-radius: var(--radius-md);
+  padding: 20px 22px;
+  margin-top: 8px;
+}
+.fac-reassure h3 { margin: 0 0 8px; color: var(--accent-dark); }
+.fac-reassure p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+
+/* Nearby facilities list */
+.fac-nearby ul { list-style: none; padding: 0; margin: 0; }
+.fac-nearby li { margin-bottom: 10px; }
+.fac-nearby a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+.fac-nearby a::before { content: "→"; color: var(--accent); }
+
+/* Map embed */
+.fac-map {
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  margin-top: 8px;
+}
+.fac-map iframe { display: block; width: 100%; height: 320px; border: 0; }
